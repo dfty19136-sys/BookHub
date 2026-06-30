@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتبة المعرفة | الكتب</title>
+<link rel="icon" href="icons/favicon.ico">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="brand-icon"><img src="images/logo.png" alt="شعار مكتبة المعرفة"></span> مكتبة المعرفة</a>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="books.html">الكتب</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="nav-cta">
+      <a href="login.html" class="btn btn-outline">تسجيل الدخول</a>
+    </div>
+    <button class="nav-toggle"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="hero" style="padding:60px 0 80px;">
+  <div class="container" style="grid-template-columns:1fr;text-align:center">
+    <div class="hero-text" style="margin:0 auto">
+      <span class="eyebrow">مكتبتنا الكاملة</span>
+      <h1>تصفّح آلاف الكتب <span>في تصنيفات متنوعة</span></h1>
+      <p style="margin-inline:auto">ابحث عن كتابك القادم بسهولة باستخدام الفلاتر والبحث السريع.</p>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="search-row reveal">
+      <input type="text" id="bookSearch" placeholder="ابحث عن كتاب بالعنوان...">
+      <button class="btn btn-primary" type="button">🔍 بحث</button>
+    </div>
+
+    <div class="filter-bar reveal">
+      <button class="filter-chip active" data-filter="all">الكل</button>
+      <button class="filter-chip" data-filter="novel">روايات</button>
+      <button class="filter-chip" data-filter="history">تاريخ</button>
+      <button class="filter-chip" data-filter="self">تطوير ذات</button>
+      <button class="filter-chip" data-filter="science">علوم</button>
+    </div>
+
+    <div class="grid">
+
+      <div class="card book-card reveal" data-category="novel">
+        <div class="book-cover" style="background:linear-gradient(160deg,#3B82F6,#1E3A8A)">ساعة الرمل</div>
+        <div class="card-body">
+          <span class="tag">رواية</span>
+          <h3>ساعة الرمل المنسية</h3>
+          <p>حكاية مشوقة تدور أحداثها بين زمنين متباعدين تجمعهما رسالة واحدة.</p>
+          <div class="meta"><span class="stars">★★★★★</span><span>312 صفحة</span></div>
+        </div>
+      </div>
+
+      <div class="card book-card reveal" data-category="self">
+        <div class="book-cover" style="background:linear-gradient(160deg,#D4A24C,#9C6B1F)">عقل متيقظ</div>
+        <div class="card-body">
+          <span class="tag">تطوير ذات</span>
+          <h3>عقل متيقظ</h3>
+          <p>دليل عملي لبناء عادات يومية تمنحك تركيزًا أعمق وحياة أكثر توازنًا.</p>
+          <div class="meta"><span class="stars">★★★★☆</span><span>198 صفحة</span></div>
+        </div>
+      </div>
+
+      <div class="card book-card reveal" data-category="history">
+        <div class="book-cover" style="background:linear-gradient(160deg,#6EE7F2,#1E3A8A)">حضارات</div>
+        <div class="card-body">
+          <span class="tag">تاريخ</span>
+          <h3>حضارات على ضفاف الأنهار</h3>
+          <p>رحلة موثقة عبر أعظم الحضارات الإنسانية ونشأتها على ضفاف الأنهار الكبرى.</p>
+          <div class="meta"><span class="stars">★★★★★</span><span>256 صفحة</span></div>
+        </div>
+      </div>
+
+      <div class="card book-card reveal" data-category="science">
+        <div class="book-cover" style="background:linear-gradient(160deg,#1E3A8A,#0F1B3C)">الكون الخفي</div>
+        <div class="card-body">
+          <span class="tag">علوم</span>
+          <h3>الكون الخفي</h3>
+          <p>استكشاف مبسّط لأسرار الفيزياء الفلكية وأحدث اكتشافات علم الكونيات.</p>
+          <div class="meta"><span class="stars">★★★★☆</span><span>284 صفحة</span></div>
+        </div>
+      </div>
+
+      <div class="card book-card reveal" data-category="novel">
+        <div class="book-cover" style="background:linear-gradient(160deg,#F4B860,#D4A24C)">ظل الياسمين</div>
+        <div class="card-body">
+          <span class="tag">رواية</span>
+          <h3>ظل الياسمين</h3>
+          <p>قصة حب وفقد تدور أحداثها في أزقة دمشق القديمة خلال أربعينيات القرن الماضي.</p>
+          <div class="meta"><span class="stars">★★★★★</span><span>340 صفحة</span></div>
+        </div>
+      </div>
+
+      <div class="card book-card reveal" data-category="self">
+        <div class="book-cover" style="background:linear-gradient(160deg,#3B82F6,#0F1B3C)">قوة العادة</div>
+        <div class="card-body">
+          <span class="tag">تطوير ذات</span>
+          <h3>قوة العادة الصغيرة</h3>
+          <p>كيف تبني عادات تدوم باستخدام خطوات بسيطة قابلة للتطبيق يوميًا.</p>
+          <div class="meta"><span class="stars">★★★★☆</span><span>176 صفحة</span></div>
+        </div>
+      </div>
+
+      <div class="card book-card reveal" data-category="history">
+        <div class="book-cover" style="background:linear-gradient(160deg,#9C6B1F,#D4A24C)">طريق الحرير</div>
+        <div class="card-body">
+          <span class="tag">تاريخ</span>
+          <h3>طريق الحرير</h3>
+          <p>كيف شكّلت تجارة الحرير العلاقات بين الشرق والغرب عبر قرون طويلة.</p>
+          <div class="meta"><span class="stars">★★★★★</span><span>298 صفحة</span></div>
+        </div>
+      </div>
+
+      <div class="card book-card reveal" data-category="science">
+        <div class="book-cover" style="background:linear-gradient(160deg,#6EE7F2,#3B82F6)">شفرة الحياة</div>
+        <div class="card-body">
+          <span class="tag">علوم</span>
+          <h3>شفرة الحياة</h3>
+          <p>مقدمة شيقة لعلم الوراثة وكيف تُحدد جيناتنا من نحن.</p>
+          <div class="meta"><span class="stars">★★★★☆</span><span>222 صفحة</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <span>© 2026 مكتبة المعرفة. جميع الحقوق محفوظة.</span>
+      <span>صُنع بحب للقرّاء العرب 💙</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

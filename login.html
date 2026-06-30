@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتبة المعرفة | تسجيل الدخول</title>
+<link rel="icon" href="icons/favicon.ico">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="brand-icon"><img src="images/logo.png" alt="شعار مكتبة المعرفة"></span> مكتبة المعرفة</a>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="books.html">الكتب</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="nav-cta"></div>
+    <button class="nav-toggle"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="auth-wrap">
+  <div class="auth-card">
+    <a href="index.html" class="brand"><span class="brand-icon"><img src="images/logo.png" alt="شعار مكتبة المعرفة"></span> مكتبة المعرفة</a>
+    <h1>مرحبًا بعودتك</h1>
+    <p class="sub">سجّل الدخول لمتابعة قراءاتك المفضلة</p>
+
+    <div id="loginAlert" class="alert"></div>
+
+    <form id="loginForm" novalidate>
+      <div class="field">
+        <label for="email">البريد الإلكتروني</label>
+        <input type="email" id="email" placeholder="example@email.com">
+      </div>
+      <div class="field">
+        <label for="password">كلمة المرور</label>
+        <input type="password" id="password" placeholder="••••••••">
+      </div>
+      <div class="field-row">
+        <label class="checkbox"><input type="checkbox"> تذكرني</label>
+        <a href="#">نسيت كلمة المرور؟</a>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">تسجيل الدخول</button>
+    </form>
+
+    <div class="divider">أو سجّل عبر</div>
+    <div class="social-row">
+      <a href="#" class="social-btn">Google</a>
+      <a href="#" class="social-btn">Apple</a>
+    </div>
+
+    <p class="auth-footer">ليس لديك حساب؟ <a href="#">أنشئ حسابًا جديدًا</a></p>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

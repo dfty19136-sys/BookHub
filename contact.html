@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتبة المعرفة | تواصل معنا</title>
+<link rel="icon" href="icons/favicon.ico">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="brand-icon"><img src="images/logo.png" alt="شعار مكتبة المعرفة"></span> مكتبة المعرفة</a>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="books.html">الكتب</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="nav-cta">
+      <a href="login.html" class="btn btn-outline">تسجيل الدخول</a>
+    </div>
+    <button class="nav-toggle"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="hero" style="padding:60px 0 80px;">
+  <div class="container" style="grid-template-columns:1fr;text-align:center">
+    <div class="hero-text" style="margin:0 auto">
+      <span class="eyebrow">تواصل معنا</span>
+      <h1>يسعدنا <span>سماع صوتك</span></h1>
+      <p style="margin-inline:auto">لديك استفسار أو اقتراح؟ فريقنا جاهز للرد عليك في أقرب وقت.</p>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-info-card reveal">
+        <h3>معلومات التواصل</h3>
+        <p>اختر الطريقة الأنسب لك وسنكون سعداء بالرد عليك.</p>
+
+        <div class="info-item">
+          <div class="info-icon">✉</div>
+          <div><h4>البريد الإلكتروني</h4><p>support@maarefa-library.com</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📞</div>
+          <div><h4>الهاتف</h4><p>966 11 234 5678+</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div><h4>العنوان</h4><p>الرياض، المملكة العربية السعودية</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">🕒</div>
+          <div><h4>أوقات العمل</h4><p>السبت – الخميس، 9 ص – 6 م</p></div>
+        </div>
+      </div>
+
+      <div class="form-card reveal">
+        <div id="contactAlert" class="alert"></div>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">الاسم الكامل</label>
+              <input type="text" id="name" placeholder="اكتب اسمك">
+            </div>
+            <div class="field">
+              <label for="cemail">البريد الإلكتروني</label>
+              <input type="email" id="cemail" placeholder="example@email.com">
+            </div>
+          </div>
+          <div class="field">
+            <label for="subject">الموضوع</label>
+            <input type="text" id="subject" placeholder="عنوان رسالتك">
+          </div>
+          <div class="field">
+            <label for="message">الرسالة</label>
+            <textarea id="message" placeholder="اكتب رسالتك هنا..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">إرسال الرسالة</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <span>© 2026 مكتبة المعرفة. جميع الحقوق محفوظة.</span>
+      <span>صُنع بحب للقرّاء العرب 💙</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
